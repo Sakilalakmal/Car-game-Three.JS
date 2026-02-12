@@ -1,5 +1,7 @@
 # Velocity Loop - Web Car Game
 
+<img width="600" height="600" alt="Gemini_Generated_Image_gfoy0egfoy0egfoy" src="https://github.com/user-attachments/assets/ab226039-e2f3-4835-a6ba-367c4f8be941" />
+
 A lightweight arcade racing game built with **Vite + React + TypeScript + Three.js**.
 
 ## Run
