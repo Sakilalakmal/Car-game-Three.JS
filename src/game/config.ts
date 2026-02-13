@@ -60,10 +60,31 @@ export const SKIN_COLORS: Record<CarSkinId, { body: number; stripe: number; whee
   carbon: { body: 0x3b3f44, stripe: 0x8f99a1, wheel: 0x0f0f0f },
 };
 
-export const QUALITY_SETTINGS: Record<GraphicsQuality, { pixelRatio: number; shadows: boolean; msaa: boolean }> = {
-  low: { pixelRatio: 1, shadows: false, msaa: false },
-  medium: { pixelRatio: 1.25, shadows: false, msaa: true },
-  high: { pixelRatio: 2, shadows: true, msaa: true },
+export const QUALITY_SETTINGS: Record<
+  GraphicsQuality,
+  { pixelRatioCap: number; shadows: boolean; msaa: boolean; fogNear: number; fogFar: number }
+> = {
+  low: {
+    pixelRatioCap: 1,
+    shadows: false,
+    msaa: false,
+    fogNear: 72,
+    fogFar: 195,
+  },
+  medium: {
+    pixelRatioCap: 1.5,
+    shadows: false,
+    msaa: true,
+    fogNear: 90,
+    fogFar: 255,
+  },
+  high: {
+    pixelRatioCap: Number.POSITIVE_INFINITY,
+    shadows: true,
+    msaa: true,
+    fogNear: 106,
+    fogFar: 335,
+  },
 };
 
 export const DEFAULT_PROFILE: PlayerProfile = {
